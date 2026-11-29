@@ -76,7 +76,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/repo-wheel.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/repo-wheel-light.svg" />
-      <img src="assets/repo-wheel.svg" alt="Auto-rotating GitHub Repositories Wheel for Muhammad Uzair (@uzairshahidgithub): Libre-Merger, Study-Deep-Learning, cs101-offline-ctf, api-security-scanner, Fedora-Security-Automation, Ransomware-IR-Purple-Team-Exercise-Lab, Advanced-Steganography-Payload-Concealment-Detection-Lab, Detection-Engineering-Alert-Tuning-Threat-Hunting-Lab, WiFi-Security-Honeypots-Network-Surveillance-Lab" />
+      <img src="assets/repo-wheel.svg" alt="Auto-rotating GitHub Repositories Wheel for Muhammad Uzair (@uzairshahidgithub): trustme, Libre-Merger, Study-Deep-Learning, cs101-offline-ctf, api-security-scanner, Fedora-Security-Automation, Ransomware-IR-Purple-Team-Exercise-Lab, Advanced-Steganography-Payload-Concealment-Detection-Lab, Detection-Engineering-Alert-Tuning-Threat-Hunting-Lab" />
     </picture>
   </a>
 </div>
