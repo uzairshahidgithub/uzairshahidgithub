@@ -17,6 +17,7 @@
 - AI Security Guardrails & Automation (NVIDIA NeMo Guardrails, LangChain, CrewAI, AutoGen, n8n, Ollama, Hugging Face)
 
 ## Featured Public Repositories
+- [codemoinbox](https://github.com/uzairshahidgithub/codemoinbox) [TypeScript]
 - [Synaptics-Fingerprint-Driver-Hardware](https://github.com/uzairshahidgithub/Synaptics-Fingerprint-Driver-Hardware) [C] — A unified Linux fingerprint package combining a GTK4 / Libadwaita guided health & enrollment app with a native C libfprint-2 TOD driver for HP EliteBook Synaptics Validity sensors working natively with fprintd, GNOME, XFCE, KDE, and PAM.
 - [trustme](https://github.com/uzairshahidgithub/trustme) [Python] — Operational Tracking & Anti-Cheating Infrastructure in hackathon and lab exams.
 - [Libre-Merger](https://github.com/uzairshahidgithub/Libre-Merger) [HTML] — Free open-source document merger powered by LibreOffice. Merge PDF, DOCX, PPTX offline.
@@ -25,6 +26,5 @@
 - [api-security-scanner](https://github.com/uzairshahidgithub/api-security-scanner) [Python]
 - [Fedora-Security-Automation](https://github.com/uzairshahidgithub/Fedora-Security-Automation) [Shell] — A clean, lightweight, error-free automated malware and rootkit detection system that brings zero-cost enterprise security to Fedora Linux.
 - [Ransomware-IR-Purple-Team-Exercise-Lab](https://github.com/uzairshahidgithub/Ransomware-IR-Purple-Team-Exercise-Lab) — Ransomware IR + Purple Team Exercise Lab | Easy | 3 Hours | Atomic Red Team + Wazuh + Volatility3 MITRE: T1486 | T1490 | T1489 | T1562.001 | T1083 | T1021.002 No real malware used. All simulations run on owned lab infrastructure only.
-- [Advanced-Steganography-Payload-Concealment-Detection-Lab](https://github.com/uzairshahidgithub/Advanced-Steganography-Payload-Concealment-Detection-Lab) — Advanced Steganography, Payload Concealment & Detection Lab | Free Tools Only | Self-Hosted Environment MITRE ATT&CK: T1027.003 | T1105 | T1059.004 | T1566.001
 
-_Auto-updated on 2026-12-12 UTC_
+_Auto-updated on 2026-12-13 UTC_
