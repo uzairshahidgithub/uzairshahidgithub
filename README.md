@@ -76,7 +76,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/repo-wheel.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/repo-wheel-light.svg" />
-      <img src="assets/repo-wheel.svg" alt="Auto-rotating GitHub Repositories Wheel for Muhammad Uzair (@uzairshahidgithub): codemoinbox, Synaptics-Fingerprint-Driver-Hardware, trustme, Libre-Merger, Study-Deep-Learning, cs101-offline-ctf, api-security-scanner, Fedora-Security-Automation, Ransomware-IR-Purple-Team-Exercise-Lab" />
+      <img src="assets/repo-wheel.svg" alt="Auto-rotating GitHub Repositories Wheel for Muhammad Uzair (@uzairshahidgithub): Study-Deep-Learning, codemoinbox, Synaptics-Fingerprint-Driver-Hardware, trustme, Libre-Merger, cs101-offline-ctf, api-security-scanner, Fedora-Security-Automation, Ransomware-IR-Purple-Team-Exercise-Lab" />
     </picture>
   </a>
 </div>

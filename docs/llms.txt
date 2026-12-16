@@ -17,11 +17,11 @@
 - AI Security Guardrails & Automation (NVIDIA NeMo Guardrails, LangChain, CrewAI, AutoGen, n8n, Ollama, Hugging Face)
 
 ## Featured Public Repositories
+- [Study-Deep-Learning](https://github.com/uzairshahidgithub/Study-Deep-Learning) [Jupyter Notebook]
 - [codemoinbox](https://github.com/uzairshahidgithub/codemoinbox) [TypeScript]
 - [Synaptics-Fingerprint-Driver-Hardware](https://github.com/uzairshahidgithub/Synaptics-Fingerprint-Driver-Hardware) [C] — A unified Linux fingerprint package combining a GTK4 / Libadwaita guided health & enrollment app with a native C libfprint-2 TOD driver for HP EliteBook Synaptics Validity sensors working natively with fprintd, GNOME, XFCE, KDE, and PAM.
 - [trustme](https://github.com/uzairshahidgithub/trustme) [Python] — Operational Tracking & Anti-Cheating Infrastructure in hackathon and lab exams.
 - [Libre-Merger](https://github.com/uzairshahidgithub/Libre-Merger) [HTML] — Free open-source document merger powered by LibreOffice. Merge PDF, DOCX, PPTX offline.
-- [Study-Deep-Learning](https://github.com/uzairshahidgithub/Study-Deep-Learning) [Jupyter Notebook] — A collaborative Deep Learning repo led by Dr. Maria Tariq, maintained by Muhammad Uzair (129).   Blends academic theory with hands-on practice: notes, code, notebooks, projects, and open peer collaboration. No prerequisites just curiosity and a willingness to learn.
 - [cs101-offline-ctf](https://github.com/uzairshahidgithub/cs101-offline-ctf) — CS101 Offline CTF Playground: a beginner-friendly, fully offline cybersecurity capture-the-flag lab for Kali Linux practice with Wireshark, digital forensics, Linux, Windows, Active Directory, cryptography, and incident response.
 - [api-security-scanner](https://github.com/uzairshahidgithub/api-security-scanner) [Python]
 - [Fedora-Security-Automation](https://github.com/uzairshahidgithub/Fedora-Security-Automation) [Shell] — A clean, lightweight, error-free automated malware and rootkit detection system that brings zero-cost enterprise security to Fedora Linux.
