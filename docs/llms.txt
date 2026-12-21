@@ -17,9 +17,9 @@
 - AI Security Guardrails & Automation (NVIDIA NeMo Guardrails, LangChain, CrewAI, AutoGen, n8n, Ollama, Hugging Face)
 
 ## Featured Public Repositories
+- [Synaptics-Fingerprint-Driver-Hardware](https://github.com/uzairshahidgithub/Synaptics-Fingerprint-Driver-Hardware) [C] — A unified Linux fingerprint package combining a GTK4 / Libadwaita guided health & enrollment app with a native C libfprint-2 TOD driver for HP EliteBook Synaptics Validity sensors working natively with fprintd, GNOME, XFCE, KDE, and PAM.
 - [Study-Deep-Learning](https://github.com/uzairshahidgithub/Study-Deep-Learning) [Jupyter Notebook]
 - [codemoinbox](https://github.com/uzairshahidgithub/codemoinbox) [TypeScript]
-- [Synaptics-Fingerprint-Driver-Hardware](https://github.com/uzairshahidgithub/Synaptics-Fingerprint-Driver-Hardware) [C] — A unified Linux fingerprint package combining a GTK4 / Libadwaita guided health & enrollment app with a native C libfprint-2 TOD driver for HP EliteBook Synaptics Validity sensors working natively with fprintd, GNOME, XFCE, KDE, and PAM.
 - [trustme](https://github.com/uzairshahidgithub/trustme) [Python] — Operational Tracking & Anti-Cheating Infrastructure in hackathon and lab exams.
 - [Libre-Merger](https://github.com/uzairshahidgithub/Libre-Merger) [HTML] — Free open-source document merger powered by LibreOffice. Merge PDF, DOCX, PPTX offline.
 - [cs101-offline-ctf](https://github.com/uzairshahidgithub/cs101-offline-ctf) — CS101 Offline CTF Playground: a beginner-friendly, fully offline cybersecurity capture-the-flag lab for Kali Linux practice with Wireshark, digital forensics, Linux, Windows, Active Directory, cryptography, and incident response.
